@@ -11,7 +11,7 @@ defmodule Ecto.UUIDv8.MixProject do
         licenses: ["Apache-2.0"],
         links: %{
           "Docs" => "https://hexdocs.pm/ecto_uuid_v8",
-          "GitHub" => "https://github.com/devstopfix/ecto-uuid-v8",
+          "GitHub" => "https://github.com/devstopfix/ecto_uuid7/tree/uuid-v8",
           "PushinEU" => "https://pushin.eu/devstopfix/ecto-uuid-v8"
         }
       ],
