@@ -1,6 +1,6 @@
-defmodule Ecto.UUID7 do
+defmodule Ecto.UUIDv8 do
   @moduledoc """
-  A parameterized Ecto type for UUID version 7 strings.
+  A parameterized Ecto type for UUID version 8 strings.
 
   An extension to `Ecto.UUID`. To use the original UUID as your primary key:
 
@@ -15,15 +15,15 @@ defmodule Ecto.UUID7 do
   end
   ```
 
-  To use a tagged version 7 UUID:
+  To use a tagged version 8 UUID:
 
   ```elixir
   defmodule Doc do
     use Ecto.Schema
-    alias Ecto.UUID7
+    alias Ecto.UUIDv8
 
     schema "doc" do
-      field :id, UUID7,
+      field :id, UUIDv8,
         primary_key: true,
         autogenerate: true,
         skip_default_validation: true,
@@ -56,26 +56,26 @@ defmodule Ecto.UUID7 do
     s = modifiers |> System.unique_integer() |> band(0xFFF)
     t = now_ms.()
     <<_::48, _::4, _::12, _::2, _::12, b::50>> = :crypto.strong_rand_bytes(16)
-    encode(<<t::48, 7::4, tag::12, 2::2, s::12, b::50>>)
+    encode(<<t::48, 8::4, tag::12, 2::2, s::12, b::50>>)
   end
 
   def autogenerate(%{seq: modifiers}, now_ms) do
     s = modifiers |> System.unique_integer() |> band(0xFFF)
     t = now_ms.()
     <<_::48, _::4, a::12, _::2, _::12, b::50>> = :crypto.strong_rand_bytes(16)
-    encode(<<t::48, 7::4, a::12, 2::2, s::12, b::50>>)
+    encode(<<t::48, 8::4, a::12, 2::2, s::12, b::50>>)
   end
 
   def autogenerate(%{tag: tag}, now_ms) do
     t = now_ms.()
     <<_::48, _::4, _::12, _::2, b::62>> = :crypto.strong_rand_bytes(16)
-    encode(<<t::48, 7::4, tag::12, 2::2, b::62>>)
+    encode(<<t::48, 8::4, tag::12, 2::2, b::62>>)
   end
 
   def autogenerate(%{}, now_ms) do
     t = now_ms.()
     <<_::48, _::4, a::12, _::2, b::62>> = :crypto.strong_rand_bytes(16)
-    encode(<<t::48, 7::4, a::12, 2::2, b::62>>)
+    encode(<<t::48, 8::4, a::12, 2::2, b::62>>)
   end
 
   @impl Ecto.ParameterizedType

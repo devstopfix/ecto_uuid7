@@ -1,4 +1,4 @@
-defmodule Ecto.UUID7.Soak do
+defmodule Ecto.UUIDv8.Soak do
 
   @moduledoc """
   Run an extended soak test generating many IDs and checking for duplicates.
@@ -9,7 +9,7 @@ defmodule Ecto.UUID7.Soak do
 
   Params are duration and unit (second, minute, hour).
   """
-  alias Ecto.UUID7
+  alias Ecto.UUIDv8
 
   def run([duration, unit]) do
     {duration, ""} = Integer.parse(duration)
@@ -18,12 +18,12 @@ defmodule Ecto.UUID7.Soak do
     |> DateTime.add(duration, unit)
     |> DateTime.to_unix(:second)
 
-    # UUID v7 test - choose options
-    # opts = UUID7.init([])
-    # opts = UUID7.init([seq: true])
-    # opts = UUID7.init([tag: 0x50A])
-    opts = UUID7.init([seq: true, tag: 0x50A])
-    next_uuid = fn -> UUID7.autogenerate(opts) end
+    # UUID v8 test - choose options
+    # opts = UUIDv8.init([])
+    # opts = UUIDv8.init([seq: true])
+    # opts = UUIDv8.init([tag: 0x50A])
+    opts = UUIDv8.init([seq: true, tag: 0x50A])
+    next_uuid = fn -> UUIDv8.autogenerate(opts) end
     # UUID v4 test
     # next_uuid = fn -> Ecto.UUID.generate() end
 
@@ -85,4 +85,4 @@ defmodule Ecto.UUID7.Soak do
 
 end
 
-Ecto.UUID7.Soak.run(System.argv())
+Ecto.UUIDv8.Soak.run(System.argv())

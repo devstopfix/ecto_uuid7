@@ -1,20 +1,20 @@
-defmodule Ecto.UUID7.MixProject do
+defmodule Ecto.UUIDv8.MixProject do
   use Mix.Project
 
   def project do
     [
-      app: :ecto_uuid7,
+      app: :ecto_uuid_v8,
       deps: deps(),
       elixir: "~> 1.13",
       start_permanent: Mix.env() == :prod,
       package: [
         licenses: ["MIT"],
         links: %{
-          "Docs" => "https://hexdocs.pm/ecto_uuid7",
-          "GitHub" => "https://github.com/devstopfix/ecto_uuid7"
+          "Docs" => "https://hexdocs.pm/ecto_uuid_v8",
+          "GitHub" => "https://github.com/devstopfix/ecto-uuid-v8"
         }
       ],
-      source_url: "https://github.com/devstopfix/ecto_uuid7",
+      source_url: "https://github.com/devstopfix/ecto-uuid-v8",
       version: "1.0.0"
     ]
   end

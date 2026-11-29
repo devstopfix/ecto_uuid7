@@ -20,7 +20,7 @@ erl_crash.dump
 *.ez
 
 # Ignore package tarball (built via "mix hex.build").
-ecto_uuid7-*.tar
+ecto_uuid_v8-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
