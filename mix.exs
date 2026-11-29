@@ -5,6 +5,8 @@ defmodule Ecto.UUIDv8.MixProject do
     [
       app: :ecto_uuid_v8,
       deps: deps(),
+      description: "Version 8 identifiers with tags are friendlier to you and to your database when used as
+primary keys",
       elixir: "~> 1.16",
       start_permanent: Mix.env() == :prod,
       package: [
@@ -29,7 +31,8 @@ defmodule Ecto.UUIDv8.MixProject do
   defp deps do
     [
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
-      {:ecto, "~> 3.0"}
+      {:ecto, "~> 3.0"},
+      {:ex_doc, ">= 0.0.0", only: :dev, runtime: false}
     ]
   end
 end
