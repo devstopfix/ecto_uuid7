@@ -11,10 +11,11 @@ defmodule Ecto.UUIDv8.MixProject do
         licenses: ["MIT"],
         links: %{
           "Docs" => "https://hexdocs.pm/ecto_uuid_v8",
-          "GitHub" => "https://github.com/devstopfix/ecto-uuid-v8"
+          "GitHub" => "https://github.com/devstopfix/ecto-uuid-v8",
+          "PushinEU" => "https://pushin.eu/devstopfix/ecto-uuid-v8"
         }
       ],
-      source_url: "https://github.com/devstopfix/ecto-uuid-v8",
+      source_url: "https://pushin.eu/devstopfix/ecto-uuid-v8",
       version: "1.0.0"
     ]
   end
