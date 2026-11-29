@@ -8,7 +8,7 @@ defmodule Ecto.UUIDv8.MixProject do
       elixir: "~> 1.16",
       start_permanent: Mix.env() == :prod,
       package: [
-        licenses: ["MIT"],
+        licenses: ["Apache-2.0"],
         links: %{
           "Docs" => "https://hexdocs.pm/ecto_uuid_v8",
           "GitHub" => "https://github.com/devstopfix/ecto-uuid-v8",
@@ -16,7 +16,7 @@ defmodule Ecto.UUIDv8.MixProject do
         }
       ],
       source_url: "https://pushin.eu/devstopfix/ecto-uuid-v8",
-      version: "1.0.0"
+      version: "1.0.8"
     ]
   end
 
