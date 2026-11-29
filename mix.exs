@@ -5,7 +5,7 @@ defmodule Ecto.UUIDv8.MixProject do
     [
       app: :ecto_uuid_v8,
       deps: deps(),
-      elixir: "~> 1.13",
+      elixir: "~> 1.16",
       start_permanent: Mix.env() == :prod,
       package: [
         licenses: ["MIT"],
